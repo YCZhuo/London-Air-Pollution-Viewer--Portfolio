@@ -33,7 +33,8 @@ The application retrieves current and recent historical air quality data from th
 
 Users can refresh the Air Quality Index (AQI) and switch between historical pollution trends and API-driven air quality charts.
 
-<img width="800" height="501" alt="api-visualisation" src="https://github.com/user-attachments/assets/d4fb3945-319d-4ffa-9439-dd47c97c25d7" />
+<img width="800" height="501" alt="api-visualisation" src="https://github.com/user-attachments/assets/be89c327-b1a6-4aef-85ad-c68b6ecfc470" />
+
 
 ## My Contributions
 
